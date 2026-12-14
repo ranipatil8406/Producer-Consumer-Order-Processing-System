@@ -1,0 +1,27 @@
+# Compiled Java files and archives
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+# Build output directories
+bin/
+out/
+build/
+target/
+
+# Eclipse workspace / local temporary metadata (keep .project, .classpath, .settings/)
+.metadata/
+.recommenders/
+*.tmp
+*.bak
+*.swp
+*~
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
