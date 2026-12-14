@@ -44,18 +44,31 @@ ProducerConsumerProject/
     └── Main.java         # Entry point creating queue, starting & joining threads
 ```
 
-## How to Compile and Run the Project
-Open a terminal inside the `ProducerConsumerProject` directory and run:
+## How to Run the Project
 
-1. **Compile all Java files:**
-   ```bash
-   javac -d out src/Order.java src/OrderQueue.java src/Producer.java src/Consumer.java src/Main.java
-   ```
+### Method 1: Run Using Eclipse IDE (Recommended)
 
-2. **Run the application:**
-   ```bash
-   java -cp out Main
-   ```
+1. Import `ProducerConsumerProject` into Eclipse.
+2. Expand the `src` folder.
+3. Open `Main.java`.
+4. Right-click and select **Run As → Java Application**.
+5. View the application output in the Eclipse Console.
+
+### Method 2: Run Using Terminal
+
+Open a terminal inside the `ProducerConsumerProject` directory.
+
+**1. Compile all Java files:**
+
+```bash
+javac -d out src/Order.java src/OrderQueue.java src/Producer.java src/Consumer.java src/Main.java
+```
+
+**2. Run the application:**
+
+```bash
+java -cp out Main
+```
 
 ## Sample Output
 ```text
