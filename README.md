@@ -1,4 +1,4 @@
-# Producer-Consumer System Using Java Multithreading and Collections
+# Producer-Consumer-Order-Processing-System
 
 ## Project Overview
 This project is a Core Java 21 order-processing simulation that solves the classic **Producer-Consumer** concurrency problem. A `Producer` thread generates customer orders and places them into a shared bounded queue (`OrderQueue`), while a `Consumer` thread retrieves and processes those orders concurrently.
